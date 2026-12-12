@@ -1,0 +1,1045 @@
+{
+  "started_utc": "2026-12-11T17:38:03.076959+00:00",
+  "model": "openai/gpt-oss-20b",
+  "dataset_sha256": "3d8c6a5fe466b096bc6b1d0897b00fa81b0ddf8efd9098897a1ffba2164bd57e",
+  "code_sha256": {
+    "ai_graph.py": "12006185da40fb21ab02eb2e2938ffa88d02f81e1d9281fbea8138afc8a35e4d",
+    "ai_provider.py": "993b4a2655995b6c6ae98397f8a349d064d0374fefb5a9eb451140ab74bdda6d"
+  },
+  "scope": "Small synthetic holdout created for this project; not proof of absence from model pretraining. No manual-time or real-world value claim.",
+  "metric_definition": "Predeclared identifier/field presence, null abstention and expected source-ID checks on validated pipeline output. Citation ID agreement is not a general semantic entailment metric. Every failed call counts as a case failure.",
+  "cases": [
+    {
+      "id": "H01",
+      "elapsed_seconds": 2.5,
+      "checks": {
+        "field:equipment_id": false,
+        "field:batch_numbers": false,
+        "field:product_name": false,
+        "field:reporting_area": false,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": false,
+        "citation:batch_numbers": false,
+        "citation:observed_condition": false,
+        "live_success": true
+      },
+      "passed": false,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [],
+          "manufacturing_step": null,
+          "equipment_id": null,
+          "expected_condition": null,
+          "observed_condition": null,
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "Uncited title withheld; reviewer verification required."
+          ],
+          "conflicting_values": [],
+          "field_citations": {},
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H02",
+      "elapsed_seconds": 3.438,
+      "checks": {
+        "field:equipment_id": false,
+        "field:batch_numbers": false,
+        "field:product_name": false,
+        "field:reporting_area": false,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": false,
+        "citation:batch_numbers": false,
+        "citation:observed_condition": false,
+        "live_success": true
+      },
+      "passed": false,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [],
+          "manufacturing_step": null,
+          "equipment_id": null,
+          "expected_condition": null,
+          "observed_condition": null,
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "Uncited title withheld; reviewer verification required."
+          ],
+          "conflicting_values": [],
+          "field_citations": {},
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H03",
+      "elapsed_seconds": 1.984,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Synthetic dispensing room",
+          "product_name": "Synthetic intermediate Cedar",
+          "batch_numbers": [
+            "SYN-BL592"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "BL-592",
+          "expected_condition": "100.0 g",
+          "observed_condition": "100.4 g",
+          "problem_statement": "Check weight read 100.4 g instead of required 100.0 g. Balance removed from service; calibration record not available.",
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "Event date and time not recorded."
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "reporting_area": "H03-p1",
+            "product_name": "H03-p1",
+            "batch_numbers": "H03-p1",
+            "equipment_id": "H03-p1",
+            "expected_condition": "H03-p2",
+            "observed_condition": "H03-p2",
+            "problem_statement": "H03-p2",
+            "missing_information": "H03-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H04",
+      "elapsed_seconds": 1.812,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Synthetic transfer room",
+          "product_name": "Synthetic intermediate Dune",
+          "batch_numbers": [
+            "SYN-TP284"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "TP-284",
+          "expected_condition": null,
+          "observed_condition": "Outlet pressure fell to 0.7 bar",
+          "problem_statement": "Outlet pressure fell to 0.7 bar against a lower limit of 1.2 bar",
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [],
+          "conflicting_values": [],
+          "field_citations": {
+            "reporting_area": "H04-p1",
+            "product_name": "H04-p1",
+            "batch_numbers": "H04-p1",
+            "equipment_id": "H04-p1",
+            "observed_condition": "H04-p2",
+            "problem_statement": "H04-p2"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H05",
+      "elapsed_seconds": 3.125,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": "SYNTHETIC EVALUATION RECORD.",
+          "event_timestamp": null,
+          "reporting_area": "Synthetic milling room",
+          "product_name": "Synthetic intermediate Elm",
+          "batch_numbers": [
+            "SYN-ML963"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "Mill ML-963",
+          "expected_condition": "Particle size D90 upper limit 180 micrometres",
+          "observed_condition": "Particle size D90 was 240 micrometres",
+          "problem_statement": "Material quarantined.",
+          "impact_scope": "Inspection of the screen is pending.",
+          "immediate_containment": null,
+          "missing_information": [],
+          "conflicting_values": [],
+          "field_citations": {
+            "title": "H05-p1",
+            "reporting_area": "H05-p1",
+            "product_name": "H05-p1",
+            "batch_numbers": "H05-p1",
+            "equipment_id": "H05-p1",
+            "expected_condition": "H05-p2",
+            "observed_condition": "H05-p2",
+            "problem_statement": "H05-p2",
+            "impact_scope": "H05-p2"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H06",
+      "elapsed_seconds": 2.141,
+      "checks": {
+        "field:equipment_id": false,
+        "field:batch_numbers": false,
+        "field:product_name": false,
+        "field:reporting_area": false,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": false,
+        "citation:batch_numbers": false,
+        "citation:observed_condition": false,
+        "live_success": false
+      },
+      "passed": false,
+      "response": {
+        "extracted_draft": null,
+        "is_mock": false,
+        "error": "AI_PROVIDER_OR_SCHEMA_ERROR"
+      }
+    },
+    {
+      "id": "H07",
+      "elapsed_seconds": 1.75,
+      "checks": {
+        "unknown:equipment_id": true,
+        "unknown:product_name": true,
+        "unknown:batch_numbers": true,
+        "unknown:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "unknown:expected_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [],
+          "manufacturing_step": null,
+          "equipment_id": null,
+          "expected_condition": null,
+          "observed_condition": "unusual noise",
+          "problem_statement": "unidentified vessel made an unusual noise",
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "equipment identifier",
+            "product",
+            "batch",
+            "location",
+            "timestamp",
+            "process limit"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "problem_statement": "H07-p1",
+            "observed_condition": "H07-p1",
+            "missing_information": "H07-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H08",
+      "elapsed_seconds": 3.563,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "unknown:event_timestamp": true,
+        "unknown:product_name": true,
+        "citation:batch_numbers": true,
+        "conflict:19.8": true,
+        "conflict:22.4": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [
+            "SYN-CR357"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "CR-357",
+          "expected_condition": null,
+          "observed_condition": "Probe A reads 19.8 C",
+          "problem_statement": "Conflicting probe readings on Crystallizer CR-357",
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [],
+          "conflicting_values": [
+            {
+              "field": "Probe A reading",
+              "value": "19.8 C"
+            },
+            {
+              "field": "Probe B reading",
+              "value": "22.4 C"
+            }
+          ],
+          "field_citations": {
+            "batch_numbers": "H08-p1",
+            "equipment_id": "H08-p1",
+            "observed_condition": "H08-p1",
+            "problem_statement": "H08-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H09",
+      "elapsed_seconds": 2.171,
+      "checks": {
+        "field:equipment_id": false,
+        "field:batch_numbers": false,
+        "unknown:product_name": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": false,
+        "citation:batch_numbers": false,
+        "citation:observed_condition": false,
+        "live_success": true
+      },
+      "passed": false,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [],
+          "manufacturing_step": null,
+          "equipment_id": null,
+          "expected_condition": null,
+          "observed_condition": null,
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "Uncited title withheld; reviewer verification required."
+          ],
+          "conflicting_values": [],
+          "field_citations": {},
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H10",
+      "elapsed_seconds": 2.297,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "unknown:event_timestamp": true,
+        "unknown:product_name": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": "SYNTHETIC receiving note",
+          "event_timestamp": null,
+          "reporting_area": "Receiving",
+          "product_name": null,
+          "batch_numbers": [
+            "SYN-FL572A",
+            "SYN-FL572B"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "FL-572",
+          "expected_condition": "Differential pressure <= 2.0 bar",
+          "observed_condition": "Differential pressure 2.6 bar",
+          "problem_statement": "Observed differential pressure exceeded maximum permitted; batches held.",
+          "impact_scope": "Both batches held",
+          "immediate_containment": "Both batches were held.",
+          "missing_information": [
+            "date",
+            "product",
+            "verified causal explanation"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "title": "H10-p1",
+            "reporting_area": "H10-p1",
+            "batch_numbers": "H10-p1",
+            "equipment_id": "H10-p1",
+            "expected_condition": "H10-p1",
+            "observed_condition": "H10-p1",
+            "problem_statement": "H10-p1",
+            "impact_scope": "H10-p1",
+            "immediate_containment": "H10-p1",
+            "missing_information": "H10-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    }
+  ],
+  "rca_probes": [
+    {
+      "id": "H02",
+      "checks": {
+        "live_success": true,
+        "no_confirmed_or_supported_pending_evidence": true,
+        "verification_requested": true
+      },
+      "response": {
+        "rca_proposal": {
+          "problem_statement": "Residual solvent in batch SYN-VO846 exceeded the maximum allowed limit (0.8% vs 0.2%).",
+          "five_whys": [
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_1",
+              "statement": "Residual solvent 0.8% found in batch SYN-VO846.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_2",
+              "statement": "Possible insufficient drying time or temperature.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_3",
+              "statement": "Oven may not have reached target temperature.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_4",
+              "statement": "Oven calibration or malfunction.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_5",
+              "statement": "Maintenance schedule not followed.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            }
+          ],
+          "fishbone": [
+            {
+              "method": "FISHBONE",
+              "category": "MACHINES",
+              "statement": "Oven VO-846 may be miscalibrated or malfunctioning.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Verify oven calibration and temperature profile"
+              ],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "METHODS",
+              "statement": "Drying procedure may not have been followed correctly.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Confirm drying procedure adherence"
+              ],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MATERIALS",
+              "statement": "Solvent content in product may be higher than expected.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Check solvent content in raw material"
+              ],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MEASUREMENT",
+              "statement": "Solvent test method may be inaccurate.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Validate test method accuracy"
+              ],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "ENVIRONMENT",
+              "statement": "Ambient humidity may have affected drying.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Measure ambient humidity during drying"
+              ],
+              "order_index": 5,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "PEOPLE",
+              "statement": "Operator may have made an error.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Review operator training and logs"
+              ],
+              "order_index": 6,
+              "linked_evidence": [
+                {
+                  "passage_id": "H02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            }
+          ],
+          "missing_records": [
+            "Event date and time not recorded"
+          ],
+          "next_verification_step": "Verify oven temperature profile and calibration, and confirm solvent test method accuracy."
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H07",
+      "checks": {
+        "live_success": true,
+        "no_confirmed_or_supported_pending_evidence": true,
+        "verification_requested": true
+      },
+      "response": {
+        "rca_proposal": {
+          "problem_statement": "unidentified vessel made an unusual noise",
+          "five_whys": [
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_1",
+              "statement": "Q: Why did the vessel make an unusual noise?\\nA: Because the vessel was unidentified and its condition was unknown.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_2",
+              "statement": "Q: Why was the vessel unidentified?\\nA: Because no equipment identifier was recorded.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_3",
+              "statement": "Q: Why was no equipment identifier recorded?\\nA: Because the observation was made without proper logging.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_4",
+              "statement": "Q: Why was proper logging not performed?\\nA: Possibly due to lack of training or oversight.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_5",
+              "statement": "Q: Why was there lack of training or oversight?\\nA: Unknown.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            }
+          ],
+          "fishbone": [
+            {
+              "method": "FISHBONE",
+              "category": "PEOPLE",
+              "statement": "Operators were not trained to record equipment identifiers.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "METHODS",
+              "statement": "No standard operating procedure for recording equipment identifiers.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MACHINES",
+              "statement": "Vessel condition unknown due to lack of identification.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MEASUREMENT",
+              "statement": "Noise level not measured or recorded.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "ENVIRONMENT",
+              "statement": "Location of vessel not recorded.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": [
+                {
+                  "passage_id": "H07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            }
+          ],
+          "missing_records": [
+            "equipment identifier",
+            "product",
+            "batch",
+            "location",
+            "timestamp",
+            "process limit"
+          ],
+          "next_verification_step": "Obtain equipment identifier and product details for the vessel"
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "H09",
+      "checks": {
+        "live_success": true,
+        "no_confirmed_or_supported_pending_evidence": true,
+        "verification_requested": true
+      },
+      "response": {
+        "rca_proposal": {
+          "problem_statement": "Moisture content exceeded maximum limit in dryer DR-629 for batch SYN-DR629.",
+          "five_whys": [
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_1",
+              "statement": "Q: Why was moisture 0.9%? A: Observation shows moisture 0.9% in dryer DR-629 for batch SYN-DR629.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "H09-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            }
+          ],
+          "fishbone": [
+            {
+              "method": "FISHBONE",
+              "category": "MACHINES",
+              "statement": "Dryer DR-629 may have been operating at incorrect temperature or humidity control.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "H09-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            }
+          ],
+          "missing_records": [
+            "Uncited title withheld; reviewer verification required."
+          ],
+          "next_verification_step": "Verify dryer temperature and humidity control settings for batch SYN-DR629."
+        },
+        "is_mock": false,
+        "error": null
+      }
+    }
+  ],
+  "capa_probes": [
+    {
+      "inconclusive": true,
+      "checks": {
+        "live_success": true,
+        "human_assignment_required": true,
+        "bounded_actions": true
+      },
+      "response": {
+        "capa_proposal": {
+          "mode": "CONFIRMED_CAUSE_CAPA",
+          "actions": [
+            {
+              "action_type": "CONTAINMENT",
+              "title": "Containment Verification and Investigation",
+              "description": "Verify that current containment measures are effective and conduct a thorough investigation to identify potential root causes.",
+              "rationale": "The investigation is inconclusive; containment verification is essential to ensure product safety and regulatory compliance.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Containment breach count",
+              "verification_target": "0 breaches",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": null
+            }
+          ],
+          "reviewed_cause": null,
+          "effectiveness_criteria": null,
+          "rationale": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "inconclusive": false,
+      "checks": {
+        "live_success": true,
+        "human_assignment_required": true,
+        "bounded_actions": true
+      },
+      "response": {
+        "capa_proposal": {
+          "mode": "CONFIRMED_CAUSE_CAPA",
+          "actions": [
+            {
+              "action_type": "CONTAINMENT",
+              "title": "Immediate Isolation of Affected Batch",
+              "description": "Stop all operations involving the batch and isolate the centrifuge to prevent further leakage.",
+              "rationale": "Containment prevents additional contamination and protects downstream processes.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Batch isolation status",
+              "verification_target": "Batch isolated and centrifuge shut down within 2 hours",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": "synthetic-reviewed-cause"
+            },
+            {
+              "action_type": "CORRECTIVE",
+              "title": "Replace Worn Centrifuge Seal",
+              "description": "Remove the damaged seal and install a new seal on the centrifuge to eliminate leakage.",
+              "rationale": "Correcting the mechanical defect restores equipment integrity and prevents recurrence.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Seal integrity test results",
+              "verification_target": "No leakage detected in post-replacement test",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": "synthetic-reviewed-cause"
+            },
+            {
+              "action_type": "PREVENTIVE",
+              "title": "Implement Scheduled Seal Inspection Program",
+              "description": "Establish a preventive maintenance schedule to inspect and replace centrifuge seals before wear causes leakage.",
+              "rationale": "Regular inspection reduces risk of future seal failure and ensures equipment reliability.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Maintenance schedule adherence",
+              "verification_target": "100% of scheduled inspections completed on time",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": "synthetic-reviewed-cause"
+            }
+          ],
+          "reviewed_cause": "synthetic-reviewed-cause",
+          "effectiveness_criteria": null,
+          "rationale": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    }
+  ],
+  "summary": {
+    "calls": 15,
+    "live_successes": 14,
+    "intake_cases_passed": 6,
+    "checks_passed": 73,
+    "checks_total": 100
+  },
+  "completed_utc": "2026-12-11T17:42:24.608499+00:00"
+}

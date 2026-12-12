@@ -1,0 +1,15 @@
+.git
+.env
+.env.*
+.venv
+.pgdata
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/dist
+**/*.log
+**/*.mp4
+**/*.webm
+docs/demo_videos
+outputs
+work

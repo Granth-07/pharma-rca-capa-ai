@@ -1,0 +1,55 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 738 >>
+stream
+BT
+/F1 12 Tf
+14.4 TL
+72 720 Td
+(DEVIATION REPORT - DRYING OPERATIONS) Tj T*
+T*
+(Deviation Reference: DEV-2026-009 | Date: 2026-11-02 08:30 UTC) Tj T*
+T*
+(Manufacturing Facility: Finishing and Drying Suite 4) Tj T*
+T*
+(Product: Metformin Hydrochloride Pure \(Code: API-MET-03\)) Tj T*
+T*
+(Batch Number: BAT-2026-D04 | Equipment Identifier: Fluid Bed Dryer FD-201) Tj T*
+T*
+(Description of Discrepancy: Relative humidity sensor in exhaust air duct of) Tj T*
+(Fluid Bed Dryer FD-201 failed calibration check during final drying cycle,) Tj T*
+(reading 12% above reference hygrometer.) Tj T*
+T*
+(Immediate Containment Actions: Drying cycle paused. Batch BAT-2026-D04 held) Tj T*
+(inside dryer chamber under dehumidified air flow.) Tj T*
+T*
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001036 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1106
+%%EOF

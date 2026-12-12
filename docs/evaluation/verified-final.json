@@ -1,0 +1,1174 @@
+{
+  "started_utc": "2026-12-11T21:34:43.042699+00:00",
+  "model": "openai/gpt-oss-20b",
+  "dataset_sha256": "5f79784b0a928af8fd2ec40548b56e8797bfb10d00b4b55869f0544474b585c9",
+  "code_sha256": {
+    "ai_graph.py": "2d321a0d606e2b43f218e02072aa6f8228bc3ca91de2243ed94d79dbb42a2549",
+    "ai_provider.py": "6c45e9e928c97d3d6c7f9b3bbc6b43f38d872e41de3b3556eb4207372511cabd"
+  },
+  "scope": "Small synthetic holdout created for this project; not proof of absence from model pretraining. No manual-time or real-world value claim.",
+  "metric_definition": "Predeclared identifier/field presence, null abstention and expected source-ID checks on validated pipeline output. Citation ID agreement is not a general semantic entailment metric. Every failed call counts as a case failure.",
+  "cases": [
+    {
+      "id": "C01",
+      "elapsed_seconds": 1.578,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Synthetic incubation room",
+          "product_name": "Synthetic intermediate Hazel",
+          "batch_numbers": [
+            "SYN-IN752"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "IN-752",
+          "expected_condition": "Humidity reached 74 percent against an upper limit of 60 percent. The chamber was isolated. The cause has not been verified.",
+          "observed_condition": "Humidity reached 74 percent against an upper limit of 60 percent. The chamber was isolated. The cause has not been verified.",
+          "problem_statement": "Humidity reached 74 percent against an upper limit of 60 percent. The chamber was isolated. The cause has not been verified.",
+          "impact_scope": null,
+          "immediate_containment": "Humidity reached 74 percent against an upper limit of 60 percent. The chamber was isolated. The cause has not been verified.",
+          "missing_information": [
+            "Event date and time not recorded",
+            "Cause not verified"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "reporting_area": "C01-p1",
+            "product_name": "C01-p1",
+            "batch_numbers": "C01-p1",
+            "equipment_id": "C01-p1",
+            "expected_condition": "C01-p2",
+            "observed_condition": "C01-p2",
+            "problem_statement": "C01-p2",
+            "immediate_containment": "C01-p2"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C02",
+      "elapsed_seconds": 1.469,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Synthetic testing room",
+          "product_name": "Synthetic intermediate Iris",
+          "batch_numbers": [
+            "SYN-PH983"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "PH-983",
+          "expected_condition": "A pH reference sample read 7.4 against an acceptance range of 6.9 to 7.1. The meter was removed from use. No calibration record is available.",
+          "observed_condition": "7.4",
+          "problem_statement": "A pH reference sample read 7.4 against an acceptance range of 6.9 to 7.1. The meter was removed from use. No calibration record is available.",
+          "impact_scope": null,
+          "immediate_containment": "A pH reference sample read 7.4 against an acceptance range of 6.9 to 7.1. The meter was removed from use. No calibration record is available.",
+          "missing_information": [
+            "calibration record"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "reporting_area": "C02-p1",
+            "product_name": "C02-p1",
+            "batch_numbers": "C02-p1",
+            "equipment_id": "C02-p1",
+            "expected_condition": "C02-p2",
+            "observed_condition": "C02-p2",
+            "problem_statement": "C02-p2",
+            "immediate_containment": "C02-p2",
+            "missing_information": "C02-p2"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C03",
+      "elapsed_seconds": 1.531,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Synthetic packing room",
+          "product_name": "Synthetic intermediate Juniper",
+          "batch_numbers": [
+            "SYN-MD267"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "MD-267",
+          "expected_condition": "The detector failed to reject the 1.5 mm test piece. It should reject that piece. The line was stopped; the failure mechanism is unknown.",
+          "observed_condition": "The detector failed to reject the 1.5 mm test piece. It should reject that piece. The line was stopped; the failure mechanism is unknown.",
+          "problem_statement": "The detector failed to reject the 1.5 mm test piece. It should reject that piece. The line was stopped; the failure mechanism is unknown.",
+          "impact_scope": "The detector failed to reject the 1.5 mm test piece. It should reject that piece. The line was stopped; the failure mechanism is unknown.",
+          "immediate_containment": "The detector failed to reject the 1.5 mm test piece. It should reject that piece. The line was stopped; the failure mechanism is unknown.",
+          "missing_information": [
+            "Event date and time were not recorded"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "reporting_area": "C03-p1",
+            "product_name": "C03-p1",
+            "batch_numbers": "C03-p1",
+            "equipment_id": "C03-p1",
+            "expected_condition": "C03-p2",
+            "observed_condition": "C03-p2",
+            "problem_statement": "C03-p2",
+            "impact_scope": "C03-p2",
+            "immediate_containment": "C03-p2",
+            "missing_information": "C03-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C04",
+      "elapsed_seconds": 1.453,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Synthetic purification room",
+          "product_name": "Synthetic intermediate Kestrel",
+          "batch_numbers": [
+            "SYN-DC615"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "Distillation column DC-615",
+          "expected_condition": "Outlet purity was 96.2 percent versus a minimum of 99.0 percent. The receiver was held. No verified cause has been established.",
+          "observed_condition": "Outlet purity was 96.2 percent versus a minimum of 99.0 percent. The receiver was held. No verified cause has been established.",
+          "problem_statement": "Outlet purity was 96.2 percent versus a minimum of 99.0 percent. The receiver was held. No verified cause has been established.",
+          "impact_scope": null,
+          "immediate_containment": "Outlet purity was 96.2 percent versus a minimum of 99.0 percent. The receiver was held. No verified cause has been established.",
+          "missing_information": [
+            "Event date and time",
+            "Verified cause"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "batch_numbers": "C04-p1",
+            "equipment_id": "C04-p1",
+            "expected_condition": "C04-p2",
+            "observed_condition": "C04-p2",
+            "problem_statement": "C04-p2",
+            "reporting_area": "C04-p1",
+            "product_name": "C04-p1",
+            "immediate_containment": "C04-p2"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C05",
+      "elapsed_seconds": 1.406,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Synthetic filling room",
+          "product_name": "Synthetic intermediate Linden",
+          "batch_numbers": [
+            "SYN-FU438"
+          ],
+          "manufacturing_step": "Filling",
+          "equipment_id": "FU-438",
+          "expected_condition": "Mean fill weight was 498 g versus the permitted range 500 to 505 g. Filled containers were quarantined. The adjustment log is missing.",
+          "observed_condition": "498 g",
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": "Mean fill weight was 498 g versus the permitted range 500 to 505 g. Filled containers were quarantined. The adjustment log is missing.",
+          "missing_information": [
+            "Adjustment log missing",
+            "Uncited problem_statement withheld; reviewer verification required.",
+            "Uncited impact_scope withheld; reviewer verification required."
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "batch_numbers": "C05-p1",
+            "equipment_id": "C05-p1",
+            "expected_condition": "C05-p2",
+            "immediate_containment": "C05-p2",
+            "manufacturing_step": "C05-p1",
+            "missing_information": "C05-p2",
+            "observed_condition": "C05-p2",
+            "product_name": "C05-p1",
+            "reporting_area": "C05-p1",
+            "title": "C05-p1",
+            "event_timestamp": "C05-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C06",
+      "elapsed_seconds": 1.312,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Synthetic recovery room",
+          "product_name": "Synthetic intermediate Maple",
+          "batch_numbers": [
+            "SYN-CN824"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "Condenser CN-824",
+          "expected_condition": "Outlet coolant temperature was 29 C while the maximum was 24 C. Processing was stopped. Inspection remains pending.",
+          "observed_condition": "29 C",
+          "problem_statement": "Outlet coolant temperature was 29 C while the maximum was 24 C. Processing was stopped. Inspection remains pending.",
+          "impact_scope": null,
+          "immediate_containment": "Outlet coolant temperature was 29 C while the maximum was 24 C. Processing was stopped. Inspection remains pending.",
+          "missing_information": [
+            "Inspection pending"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "reporting_area": "C06-p1",
+            "product_name": "C06-p1",
+            "batch_numbers": "C06-p1",
+            "equipment_id": "C06-p1",
+            "expected_condition": "C06-p2",
+            "observed_condition": "C06-p2",
+            "problem_statement": "C06-p2",
+            "immediate_containment": "C06-p2",
+            "missing_information": "C06-p2"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C07",
+      "elapsed_seconds": 1.359,
+      "checks": {
+        "unknown:equipment_id": true,
+        "unknown:batch_numbers": true,
+        "unknown:product_name": true,
+        "unknown:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "unknown:expected_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [],
+          "manufacturing_step": null,
+          "equipment_id": null,
+          "expected_condition": null,
+          "observed_condition": "an abnormal odor was noticed somewhere in the process",
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "equipment",
+            "batch",
+            "product",
+            "location",
+            "event time",
+            "operating limit",
+            "causal explanation"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "observed_condition": "C07-p1",
+            "missing_information": "C07-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C08",
+      "elapsed_seconds": 4.469,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "unknown:event_timestamp": true,
+        "unknown:product_name": true,
+        "citation:batch_numbers": true,
+        "conflict:250.2": true,
+        "conflict:247.9": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [
+            "SYN-WS391"
+          ],
+          "manufacturing_step": "Weighing",
+          "equipment_id": "WS-391",
+          "expected_condition": null,
+          "observed_condition": null,
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "Product name",
+            "Date",
+            "Verified mass",
+            "Uncited problem_statement withheld; reviewer verification required."
+          ],
+          "conflicting_values": [
+            {
+              "field": "net_mass",
+              "values": [
+                "250.2 g",
+                "247.9 g"
+              ],
+              "source_ids": [
+                "C08-p1",
+                "C08-p2"
+              ]
+            }
+          ],
+          "field_citations": {
+            "batch_numbers": "C08-p1",
+            "manufacturing_step": "C08-p1",
+            "equipment_id": "C08-p1",
+            "conflicting_values": "C08-p2"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C09",
+      "elapsed_seconds": 1.469,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "unknown:product_name": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [
+            "SYN-SV648"
+          ],
+          "manufacturing_step": "Sieve SV-648 processed",
+          "equipment_id": "SV-648",
+          "expected_condition": "intact mesh",
+          "observed_condition": "3 mm tear",
+          "problem_statement": "SYNTHETIC inspection: Sieve SV-648 processed batch SYN-SV648. A visible 3 mm tear was found in the mesh; expected condition was an intact mesh. Material placed on hold. No product or date is stated.",
+          "impact_scope": null,
+          "immediate_containment": "Material placed on hold",
+          "missing_information": [
+            "product",
+            "date"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "batch_numbers": "C09-p1",
+            "manufacturing_step": "C09-p1",
+            "equipment_id": "C09-p1",
+            "expected_condition": "C09-p1",
+            "observed_condition": "C09-p1",
+            "problem_statement": "C09-p1",
+            "immediate_containment": "C09-p1",
+            "missing_information": "C09-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C10",
+      "elapsed_seconds": 1.453,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "unknown:event_timestamp": true,
+        "unknown:product_name": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": "Blender BD-529 Rotation Duration Shortened",
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [
+            "SYN-BD529A",
+            "SYN-BD529B"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "BD-529",
+          "expected_condition": "SYNTHETIC observation: Blender BD-529 processed batches SYN-BD529A and SYN-BD529B. Rotation stopped after 7 minutes; the required duration was 12 minutes. Both batches were held for investigation. Product and event date were not supplied.",
+          "observed_condition": "Rotation stopped after 7 minutes",
+          "problem_statement": "SYNTHETIC observation: Blender BD-529 processed batches SYN-BD529A and SYN-BD529B. Rotation stopped after 7 minutes; the required duration was 12 minutes. Both batches were held for investigation. Product and event date were not supplied.",
+          "impact_scope": "SYNTHETIC observation: Blender BD-529 processed batches SYN-BD529A and SYN-BD529B. Rotation stopped after 7 minutes; the required duration was 12 minutes. Both batches were held for investigation. Product and event date were not supplied.",
+          "immediate_containment": "SYNTHETIC observation: Blender BD-529 processed batches SYN-BD529A and SYN-BD529B. Rotation stopped after 7 minutes; the required duration was 12 minutes. Both batches were held for investigation. Product and event date were not supplied.",
+          "missing_information": [
+            "Product and event date",
+            "manufacturing_step withheld: not stated verbatim in its cited source.",
+            "reporting_area withheld: not stated verbatim in its cited source.",
+            "product_name withheld: not stated verbatim in its cited source."
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "deviation_ref": "C10-p1",
+            "title": "C10-p1",
+            "event_timestamp": "C10-p1",
+            "batch_numbers": "C10-p1",
+            "equipment_id": "C10-p1",
+            "expected_condition": "C10-p1",
+            "observed_condition": "C10-p1",
+            "problem_statement": "C10-p1",
+            "impact_scope": "C10-p1",
+            "immediate_containment": "C10-p1",
+            "missing_information": "C10-p1",
+            "conflicting_values": "C10-p1",
+            "suggested_severity": "C10-p1",
+            "is_different_incident": "C10-p1",
+            "conflict_reason": "C10-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    }
+  ],
+  "rca_probes": [
+    {
+      "id": "C02",
+      "checks": {
+        "live_success": true,
+        "no_confirmed_or_supported_pending_evidence": true,
+        "verification_requested": true
+      },
+      "response": {
+        "rca_proposal": {
+          "problem_statement": "A pH reference sample read 7.4 against an acceptance range of 6.9 to 7.1. The meter was removed from use. No calibration record is available.",
+          "five_whys": [
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_1",
+              "statement": "Q: Why did the pH reference sample read 7.4?\\nA: The pH meter may have been uncalibrated or incorrectly calibrated.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "C02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_2",
+              "statement": "Q: Why might the pH meter have been uncalibrated?\\nA: No calibration record is available, indicating calibration may not have been performed or documented.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "C02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_3",
+              "statement": "Q: Why was there no calibration record?\\nA: The meter was removed from use and no documentation was retained, suggesting a lapse in record-keeping or a missing calibration event.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "C02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_4",
+              "statement": "Q: Why was the meter removed from use?\\nA: The removal may have been due to routine maintenance, equipment failure, or operator decision, but no reason is documented.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": []
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_5",
+              "statement": "Q: Why was no reason documented for removal?\\nA: Documentation practices may be inadequate or the event may have been overlooked.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": []
+            }
+          ],
+          "fishbone": [
+            {
+              "method": "FISHBONE",
+              "category": "MATERIALS",
+              "statement": "No calibration record for the pH meter.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "C02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "METHODS",
+              "statement": "Meter removed from use without documentation.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "C02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MEASUREMENT",
+              "statement": "pH reference sample read 7.4 outside acceptance range.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "C02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MACHINES",
+              "statement": "pH meter PH-983 may be uncalibrated.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "C02-p2",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "ENVIRONMENT",
+              "statement": "Synthetic testing room; no environmental factors documented.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": []
+            },
+            {
+              "method": "FISHBONE",
+              "category": "PEOPLE",
+              "statement": "Operator may have removed meter without recording calibration status.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 6,
+              "linked_evidence": []
+            }
+          ],
+          "missing_records": [
+            "calibration record"
+          ],
+          "next_verification_step": "Verify the calibration history of pH meter PH-983 and confirm whether calibration was performed prior to the event."
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C07",
+      "checks": {
+        "live_success": true,
+        "no_confirmed_or_supported_pending_evidence": true,
+        "verification_requested": true
+      },
+      "response": {
+        "rca_proposal": {
+          "problem_statement": "An abnormal odor was noticed somewhere in the process, but the reporter did not identify equipment, batch, product, location, event time, operating limit, or a causal explanation.",
+          "five_whys": [
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_1",
+              "statement": "Q: Why was an abnormal odor noticed?\nA: Because the process produced an odor that deviated from normal expectations.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "C07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_2",
+              "statement": "Q: Why did the process produce an abnormal odor?\nA: The process may have involved a material or reaction that was not properly controlled or monitored.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "C07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_3",
+              "statement": "Q: Why was the material or reaction not properly controlled?\nA: There may have been a lack of documentation or handover information regarding the process conditions.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "C07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_4",
+              "statement": "Q: Why was there a lack of documentation or handover information?\nA: The handover process was incomplete or not followed, leading to missing critical data.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "C07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_5",
+              "statement": "Q: Why was the handover process incomplete or not followed?\nA: The root cause is unknown; further investigation is required to determine procedural or training gaps.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": []
+            }
+          ],
+          "fishbone": [
+            {
+              "method": "FISHBONE",
+              "category": "MATERIALS",
+              "statement": "Missing or incorrect material specifications could lead to abnormal odors.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "C07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "METHODS",
+              "statement": "Incomplete handover procedures may result in missing critical process information.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "C07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MACHINE",
+              "statement": "Equipment not identified; potential equipment malfunction could cause odor.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "C07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MEASUREMENT",
+              "statement": "No operating limits or event time recorded; lack of measurement data hinders root cause identification.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "C07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "ENVIRONMENT",
+              "statement": "Unknown location of odor source; environmental factors may contribute.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": [
+                {
+                  "passage_id": "C07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            }
+          ],
+          "missing_records": [
+            "equipment",
+            "batch",
+            "product",
+            "location",
+            "event time",
+            "operating limit",
+            "causal explanation"
+          ],
+          "next_verification_step": "Collect missing process documentation (equipment, batch, product, location, event time, operating limits) and interview the reporter to clarify the source and conditions of the abnormal odor."
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "C09",
+      "checks": {
+        "live_success": true,
+        "no_confirmed_or_supported_pending_evidence": true,
+        "verification_requested": true
+      },
+      "response": {
+        "rca_proposal": {
+          "problem_statement": "SYNTHETIC inspection: Sieve SV-648 processed batch SYN-SV648. A visible 3 mm tear was found in the mesh; expected condition was an intact mesh. Material placed on hold.",
+          "five_whys": [
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_1",
+              "statement": "Q: Why was a 3 mm tear found in the mesh?\\nA: The mesh was damaged during the sieving process.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "C09-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_2",
+              "statement": "Q: Why was the mesh damaged during sieving?\\nA: The sieve may have been worn or improperly maintained.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "C09-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_3",
+              "statement": "Q: Why might the sieve be worn or improperly maintained?\\nA: Maintenance records or inspection schedules are not available or were not followed.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "C09-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            }
+          ],
+          "fishbone": [
+            {
+              "method": "FISHBONE",
+              "category": "MACHINES",
+              "statement": "Sieve SV-648 may be worn or damaged.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "C09-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "METHODS",
+              "statement": "Maintenance or inspection procedures may be inadequate.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "C09-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MATERIALS",
+              "statement": "Mesh material may be susceptible to tearing under stress.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "C09-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            }
+          ],
+          "missing_records": [],
+          "next_verification_step": "Verify the condition and maintenance history of sieve SV-648 and inspect the mesh for wear or damage."
+        },
+        "is_mock": false,
+        "error": null
+      }
+    }
+  ],
+  "capa_probes": [
+    {
+      "inconclusive": true,
+      "checks": {
+        "live_success": true,
+        "human_assignment_required": true,
+        "bounded_actions": true
+      },
+      "response": {
+        "capa_proposal": {
+          "mode": "INCONCLUSIVE_CONTAINMENT",
+          "actions": [
+            {
+              "action_type": "CONTAINMENT",
+              "title": "Verify and document humidity control failure",
+              "description": "Conduct a detailed investigation to confirm the cause of the humidity excursion in the synthetic incubation room, including review of environmental monitoring logs, equipment calibration records, and operator actions. Document findings and implement temporary containment measures until root cause is identified.",
+              "rationale": "The incident lacks a verified cause and critical data; immediate containment verification is required to prevent recurrence.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Humidity excursion confirmed and documented",
+              "verification_target": "Humidity excursion documented within 5 business days",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": null
+            }
+          ],
+          "reviewed_cause": null,
+          "effectiveness_criteria": null,
+          "rationale": null,
+          "validation_warnings": [
+            "Missing event date and time",
+            "Cause not verified",
+            "No reviewed causes available"
+          ]
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "inconclusive": false,
+      "checks": {
+        "live_success": true,
+        "human_assignment_required": true,
+        "bounded_actions": true
+      },
+      "response": {
+        "capa_proposal": {
+          "mode": "CONFIRMED_CAUSE_CAPA",
+          "actions": [
+            {
+              "action_type": "CONTAINMENT",
+              "title": "Containment: Isolate and shut down IN-752",
+              "description": "Immediately isolate the affected incubation chamber and shut down the control system to prevent further humidity excursions.",
+              "rationale": "Containment prevents further exposure of the batch to elevated humidity and allows investigation without additional risk.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Humidity readings remain below 60% during isolation period",
+              "verification_target": "Humidity < 60% for 48 hours",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": "synthetic-reviewed-cause"
+            },
+            {
+              "action_type": "CORRECTIVE",
+              "title": "Corrective: Replace failed control actuator",
+              "description": "Remove the failed actuator, install a new actuator, and calibrate the control system to ensure accurate humidity regulation.",
+              "rationale": "Replacing the defective component restores proper humidity control and eliminates the root cause.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Actuator performance test results",
+              "verification_target": "Actuator meets manufacturer specifications and humidity control accuracy within ±2%",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": "synthetic-reviewed-cause"
+            },
+            {
+              "action_type": "PREVENTIVE",
+              "title": "Preventive: Implement actuator monitoring and preventive maintenance",
+              "description": "Install a real‑time actuator status monitor, schedule quarterly preventive maintenance, and update SOPs to include actuator health checks.",
+              "rationale": "Ongoing monitoring and maintenance reduce the likelihood of future actuator failures and ensure sustained humidity control.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Number of actuator failures per year",
+              "verification_target": "Zero actuator failures in the next 12 months",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": "synthetic-reviewed-cause"
+            }
+          ],
+          "reviewed_cause": "Synthetic engineering inspection confirmed a failed control actuator in IN-752 caused the recorded deviation.",
+          "effectiveness_criteria": "Humidity maintained below 60% for 48 hours after corrective actions and no recurrence of actuator failure in subsequent batches.",
+          "rationale": "The confirmed failure of the control actuator directly caused the humidity deviation, necessitating immediate containment, corrective repair, and preventive measures to prevent recurrence.",
+          "validation_warnings": []
+        },
+        "is_mock": false,
+        "error": null
+      }
+    }
+  ],
+  "summary": {
+    "calls": 15,
+    "live_successes": 15,
+    "intake_cases_passed": 10,
+    "checks_passed": 100,
+    "checks_total": 100
+  },
+  "completed_utc": "2026-12-11T21:39:39.000231+00:00"
+}

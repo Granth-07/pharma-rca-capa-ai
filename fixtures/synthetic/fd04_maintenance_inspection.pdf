@@ -1,0 +1,61 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1194 >>
+stream
+BT
+/F1 12 Tf
+14.4 TL
+72 720 Td
+(FILTER DRYER FD-04 MAINTENANCE AND FILTER PLATE INSPECTION REPORT) Tj T*
+T*
+(Equipment Identifier: Filter Dryer FD-04 | Facility: API Isolation Bay 1 |) Tj T*
+(Date: 2026-11-07) Tj T*
+T*
+(Work Order: WO-2026-FD04-088 | Maintenance Lead: Engineering Services API) Tj T*
+(Bay 1) Tj T*
+T*
+(Physical Disassembly and Inspection: Visual and borescope inspection of the) Tj T*
+(20-micron sintered filter medium screen on FD-04 confirmed particulate) Tj T*
+(deposit accumulation blinding approximately 75 percent of active surface) Tj T*
+(area.) Tj T*
+T*
+(Flow Restriction Retest: Clean solvent circulation retest prior to cleaning) Tj T*
+(showed restricted flow of 3.2 L/min at 3.0 bar\(g\). Following ultrasonic) Tj T*
+(cleaning and back-flush cycle, clean water flow rate was restored to 14.2) Tj T*
+(L/min at 1.7 bar\(g\) within validated baseline limits.) Tj T*
+T*
+(Conclusion and Open Questions: Physical evidence supports mechanical flow) Tj T*
+(restriction caused by filter screen blinding. However, chemical origin of) Tj T*
+(the blinding deposit remains open pending analytical FTIR spectroscopy and) Tj T*
+(historical cake fine retention review.) Tj T*
+T*
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001493 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1563
+%%EOF

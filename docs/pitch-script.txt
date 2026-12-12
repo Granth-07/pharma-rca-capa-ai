@@ -1,0 +1,49 @@
+PHARMA RCA & CAPA — FIVE-MINUTE PITCH GUIDE
+
+0:00–0:30 — Problem
+Quality investigators need more than a plausible explanation. They need to know
+which record supports a finding, what is still unknown, and who approved each
+decision. This project puts AI-assisted intake, root-cause analysis and CAPA in
+one evidence-linked workspace. It is an Open Track prototype, demonstrated with
+synthetic pharmaceutical manufacturing records.
+
+0:30–1:10 — Intake
+Paste the synthetic mixer record into the copilot. Show live Groq extraction,
+the equipment and batch, and the blank event time. Click a source citation.
+Explain that identifiers must appear in their cited source, and uncertain
+paraphrases are replaced by original excerpts. A reviewer can correct the draft;
+the correction is retained rather than silently overwritten by re-extraction.
+
+1:10–1:55 — Evidence and RCA
+Qualify both records. Generate the RCA proposal and show the five-whys view,
+then the fishbone. The inspection supports the immediate torn-seal finding,
+but the deeper reason for the tear remains an open check. The AI cannot confirm
+the finding. A human supplies a rationale and selects the primary cause.
+
+1:55–2:50 — Bounded actions
+Generate CAPA. Show the proposed tasks and measurable checks. Assign a synthetic
+reviewer and due dates, then approve. The application will reject approval without
+these assignments. Mark actions complete using implementation evidence. These
+are simulated actions and outcomes, not work done at a real manufacturer.
+
+2:50–3:40 — Demonstrate a failure
+Record FAIL for effectiveness. Show the closure-blocked banner and explain that
+the backend also rejects closure. Record a documented synthetic follow-up and
+passing review; the original failure stays in audit history. Close the case.
+Closed cases reject writes until reopened with a rationale.
+
+3:40–4:15 — Architecture and reliability
+React and RTK Query talk to FastAPI. LangGraph calls Groq for structured drafts.
+PostgreSQL stores sources, proposals, reviewer decisions, actions and audit events.
+Alembic owns schema changes. PostgreSQL row locks serialize case writes; If-Match
+supports stale-write rejection, and Idempotency-Key supports AI-request replay.
+Provider failures are persisted and leave saved investigation content intact.
+
+4:15–5:00 — Evidence and limits
+Show the evaluation report with its actual figures, including failed calls.
+On ten fresh synthetic cases, 5/10 complete intake cases, 14/15 successful stage calls and 98/109 checks passed.
+The previous confirmation set passed 100/100 checks on rerun. Citation-ID and field checks are useful, but they do not prove
+general causal reasoning or regulatory compliance. No user-time savings or real
+manufacturer outcomes have been measured. The next step is an independently
+reviewed evaluation with domain investigators. End with the repository and
+reproduction instructions once you have published your chosen submission.

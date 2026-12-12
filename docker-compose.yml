@@ -1,0 +1,67 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: pharma_rca_db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-pharma_rca}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - pharma_net
+    # PostgreSQL is kept internal to Compose network as specified in requirements
+    expose:
+      - "5432"
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: pharma_rca_api
+    command: ["sh", "-c", "alembic -c backend/alembic.ini upgrade head && python -m backend.app.seed && uvicorn backend.app.main:app --host 0.0.0.0 --port 8000"]
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@db:5432/${POSTGRES_DB:-pharma_rca}
+      SYNC_DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@db:5432/${POSTGRES_DB:-pharma_rca}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      AUDIT_ACTOR: local-reviewer
+      HOST: 0.0.0.0
+      PORT: 8000
+    volumes:
+      - ./backend:/app/backend
+      - ./fixtures:/app/fixtures
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - pharma_net
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://127.0.0.1:8000}
+    container_name: pharma_rca_web
+    ports:
+      - "127.0.0.1:5173:5173"
+    depends_on:
+      - api
+    networks:
+      - pharma_net
+
+volumes:
+  pgdata:
+    name: pharma_rca_pgdata
+
+networks:
+  pharma_net:
+    driver: bridge

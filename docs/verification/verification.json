@@ -1,0 +1,9 @@
+{
+  "case_id": "4376c8cf-a7d7-4b4c-a637-c1d432faf235",
+  "live": true,
+  "state": "CLOSED",
+  "actions": 3,
+  "page_errors": [],
+  "intake_model": "openai/gpt-oss-20b",
+  "duration_seconds": 300.0
+}

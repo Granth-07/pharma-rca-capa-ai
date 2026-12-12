@@ -1,0 +1,17 @@
+CMMS MAINTENANCE WORK ORDER REPORT
+=============================================
+Work Order ID: WO-9941
+Asset Tag: CV-102 (Cooling Control Valve - Reactor R-102)
+Work Classification: Emergency Corrective Investigation
+Technician: M. Ramos (Senior Instrumentation Specialist)
+Date: 2026-11-04 16:30 UTC
+
+As-Found Inspection:
+- Diagnostic inspection of pneumatic actuator chamber revealed torn elastomeric diaphragm along perimeter seam.
+- Supply air pressure had dropped to 0.8 bar, resulting in insufficient pneumatic force to overcome valve return spring beyond 20% stem travel.
+- Thermocouple TT-102 calibrated against secondary RTD standard and verified within 0.1°C tolerance.
+
+Corrective Action Completed:
+- Replaced damaged diaphragm assembly with upgraded fluoropolymer reinforced diaphragm (Kit #ACT-552).
+- Performed 5-point calibration stroke test (0%, 25%, 50%, 75%, 100%). Observed full linear modulation without leakage.
+- Valve released back to operations at 18:45 UTC.

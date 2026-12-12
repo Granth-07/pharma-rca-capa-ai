@@ -1,0 +1,15 @@
+SHIFT LOG ENTRY - API SYNTHESIS BAY 2
+=============================================
+Date: 2026-11-04
+Shift: Day (07:00 - 19:00 UTC)
+Supervisor: J. Doe (Lead Operator)
+Line: Synthesis Reactor R-102
+Batch: BAT-2026-X88
+Product: Atorvastatin Calcium Trihydrate Intermediate
+
+Timeline of Non-Conformance:
+- 14:00 UTC: Commenced metered addition of Reagent B (coupling agent) into reactor R-102 at standard setpoint 12.5 L/hr. Jacket inlet coolant temperature was steady at 19.4°C.
+- 14:15 UTC: Temperature sensor TT-102 indicated sudden exotherm from 34.8°C to 42.5°C over an 8-minute interval (Specification: 35.0°C ± 2.0°C, Critical upper limit: 38.0°C).
+- 14:17 UTC: DCS signaled cooling supply valve CV-102 at 100% cooling demand, but physical position transmitter indicated valve remained throttled at 20% travel.
+- 14:22 UTC: Immediate containment executed. Reagent addition stopped. Operator manually opened chilled brine bypass line. Reactor batch cooled to 25.0°C within 12 minutes under continuous N2 blanket.
+- Affected Material: Batch BAT-2026-X88 isolated pending Quality Unit review and HPLC impurity profiling.

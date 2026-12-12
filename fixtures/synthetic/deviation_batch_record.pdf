@@ -1,0 +1,66 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1341 >>
+stream
+BT
+/F1 12 Tf
+14.4 TL
+72 720 Td
+(PHARMA-SYNTH MANUFACTURING BATCH DEVIATION RECORD) Tj T*
+T*
+(Deviation Reference: DEV-2026-001 | Date: 2026-11-04 14:15 UTC) Tj T*
+T*
+(Manufacturing Facility: Bay 2 Active Pharmaceutical Ingredient Facility) Tj T*
+T*
+(Product: Atorvastatin Calcium Trihydrate Intermediate \(Code: API-ATV-01\)) Tj T*
+T*
+(Batch Number: BAT-2026-X88 | Lot Size: 450 kg | Step: Step 4 - Catalytic) Tj T*
+(Coupling) Tj T*
+T*
+(Equipment Identifier: Synthesis Reactor R-102 and Cooling Control Valve) Tj T*
+(CV-102) Tj T*
+T*
+(Description of Discrepancy: During metered addition of reagent B, reactor) Tj T*
+(core temperature elevated rapidly from 34.8C setpoint to an observed peak) Tj T*
+(of 42.5C, violating critical process limit \(38.0C max\). Automated DCS) Tj T*
+(alarm triggered exotherm warning.) Tj T*
+T*
+(Immediate Containment Actions: Addition of catalyst halted at 14:16 UTC.) Tj T*
+(Secondary chilled brine bypass valve manually engaged by lead operator.) Tj T*
+(Reactor internal temperature stabilized to 24.2C within 15 minutes. Batch) Tj T*
+(isolated in reactor under nitrogen blanket pending QA disposition.) Tj T*
+T*
+(Missing Information at Intake: Secondary RTD transmitter TT-102B) Tj T*
+(calibration records and pneumatic actuator pressure logs are currently) Tj T*
+(pending maintenance retrieval.) Tj T*
+T*
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001640 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1710
+%%EOF

@@ -1,0 +1,22 @@
+From: quality-lead@pharma-synth.local
+To: rca-investigators@pharma-synth.local
+Subject: URGENT: Deviation DEV-2026-001 - Temperature excursion on R-102 batch BAT-2026-X88
+Date: Wed, 04 Nov 2026 15:05:00 +0000
+Message-ID: <dev-2026-001-notification@pharma-synth.local>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Quality Team,
+
+A critical process deviation occurred today at 14:15 UTC in API Synthesis Bay 2 on Reactor R-102.
+Batch affected: BAT-2026-X88 (Atorvastatin Calcium Trihydrate Intermediate).
+
+During Step 4 (Catalytic Coupling), reaction temperature peaked at 42.5°C against an upper limit of 38.0°C.
+Operations implemented immediate containment by halting reagent addition and opening manual coolant bypass.
+Batch is on QA hold. Initial inspection suggests cooling valve CV-102 failed to modulate.
+
+Please initiate formal deviation intake, root cause investigation, and CAPA formulation in the RCA workspace.
+
+Regards,
+H. Vance
+Quality Assurance Lead

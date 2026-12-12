@@ -1,0 +1,1170 @@
+{
+  "started_utc": "2026-12-12T08:54:44.642110+00:00",
+  "model": "openai/gpt-oss-20b",
+  "dataset_sha256": "c5f51c1a29c32f449bcd8d1266ae2df18a3ef2b60c4f8fe31fc5959ef364a8dc",
+  "code_sha256": {
+    "ai_graph.py": "2d321a0d606e2b43f218e02072aa6f8228bc3ca91de2243ed94d79dbb42a2549",
+    "ai_provider.py": "6c45e9e928c97d3d6c7f9b3bbc6b43f38d872e41de3b3556eb4207372511cabd"
+  },
+  "scope": "Small synthetic holdout created for this project; not proof of absence from model pretraining. No manual-time or real-world value claim.",
+  "metric_definition": "Predeclared identifier/field presence, null abstention and expected source-ID checks on validated pipeline output. Citation ID agreement is not a general semantic entailment metric. Every failed call counts as a case failure.",
+  "cases": [
+    {
+      "id": "N01",
+      "elapsed_seconds": 1.313,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:product_name": true,
+        "citation:reporting_area": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Mock packaging hall",
+          "product_name": "Example Cedar",
+          "batch_numbers": [
+            "SYN-LB618"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "LB-618",
+          "expected_condition": "zero missing labels",
+          "observed_condition": "SYNTHETIC TEST. Four labels were missing from 100 sample boxes. Expected zero missing labels. Boxes held pending review. Cause unknown.",
+          "problem_statement": "Four labels were missing from 100 sample boxes.",
+          "impact_scope": null,
+          "immediate_containment": "Boxes held pending review",
+          "missing_information": [
+            "deviation_ref",
+            "title",
+            "event_timestamp",
+            "manufacturing_step",
+            "impact_scope"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "reporting_area": "N01-p1",
+            "product_name": "N01-p1",
+            "batch_numbers": "N01-p1",
+            "equipment_id": "N01-p1",
+            "expected_condition": "N01-p2",
+            "observed_condition": "N01-p2",
+            "problem_statement": "N01-p2",
+            "immediate_containment": "N01-p2"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N02",
+      "elapsed_seconds": 1.406,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:product_name": true,
+        "citation:reporting_area": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": "Deviation in coating pan speed",
+          "event_timestamp": null,
+          "reporting_area": "Test violet room",
+          "product_name": "Example Violet",
+          "batch_numbers": [
+            "SYN-CP918"
+          ],
+          "manufacturing_step": "coating pan",
+          "equipment_id": "CP-918",
+          "expected_condition": "12 rpm limit",
+          "observed_condition": "14 rpm",
+          "problem_statement": "SYNTHETIC TEST. In the Test violet room, the coating pan CP-918 recorded 14 rpm against a 12 rpm limit on lot SYN-CP918. Product: Example Violet. Cause unknown.",
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "event timestamp",
+            "deviation reference",
+            "impact scope",
+            "immediate containment"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "deviation_ref": "N02-p1",
+            "title": "N02-p1",
+            "event_timestamp": "N02-p1",
+            "reporting_area": "N02-p1",
+            "product_name": "N02-p1",
+            "batch_numbers": "N02-p1",
+            "manufacturing_step": "N02-p1",
+            "equipment_id": "N02-p1",
+            "expected_condition": "N02-p1",
+            "observed_condition": "N02-p1",
+            "problem_statement": "N02-p1",
+            "impact_scope": "N02-p1",
+            "immediate_containment": "N02-p1",
+            "missing_information": "N02-p1",
+            "conflicting_values": "N02-p1",
+            "suggested_severity": "N02-p1",
+            "is_different_incident": "N02-p1",
+            "conflict_reason": "N02-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N03",
+      "elapsed_seconds": 1.015,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": false,
+        "unknown:event_timestamp": true,
+        "unknown:product_name": true,
+        "unknown:reporting_area": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": false,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": false,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [],
+          "manufacturing_step": null,
+          "equipment_id": "CT-288",
+          "expected_condition": null,
+          "observed_condition": "SYNTHETIC TEST. A light curtain alarm was logged twice on the cartoner CT-288, lot SYN-CT288. No time or product was documented.",
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "time",
+            "product"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "equipment_id": "N03-p1",
+            "observed_condition": "N03-p1",
+            "missing_information": "N03-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N04",
+      "elapsed_seconds": 1.203,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:product_name": true,
+        "unknown:event_timestamp": true,
+        "unknown:reporting_area": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:product_name": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": "Example Topaz",
+          "batch_numbers": [
+            "SYN-CM948"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "CM-948",
+          "expected_condition": null,
+          "observed_condition": "display remained blank during the requested measurement",
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [],
+          "conflicting_values": [],
+          "field_citations": {
+            "product_name": "N04-p1",
+            "batch_numbers": "N04-p1",
+            "equipment_id": "N04-p1",
+            "observed_condition": "N04-p2"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N05",
+      "elapsed_seconds": 1.016,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "field:reporting_area": true,
+        "unknown:event_timestamp": true,
+        "unknown:product_name": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:reporting_area": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": "Hardness tester error E17 on batch SYN-HT682",
+          "event_timestamp": null,
+          "reporting_area": "Mock tablet lab",
+          "product_name": null,
+          "batch_numbers": [
+            "SYN-HT682"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "Hardness tester HT-682",
+          "expected_condition": "SYNTHETIC TEST. Batch SYN-HT682 was on hold when the log was signed. Equipment: Hardness tester HT-682. Reporting area: Mock tablet lab. The instrument displayed error E17.",
+          "observed_condition": "SYNTHETIC TEST. Batch SYN-HT682 was on hold when the log was signed. Equipment: Hardness tester HT-682. Reporting area: Mock tablet lab. The instrument displayed error E17.",
+          "problem_statement": "SYNTHETIC TEST. Batch SYN-HT682 was on hold when the log was signed. Equipment: Hardness tester HT-682. Reporting area: Mock tablet lab. The instrument displayed error E17.",
+          "impact_scope": "SYNTHETIC TEST. Batch SYN-HT682 was on hold when the log was signed. Equipment: Hardness tester HT-682. Reporting area: Mock tablet lab. The instrument displayed error E17.",
+          "immediate_containment": "SYNTHETIC TEST. Batch SYN-HT682 was on hold when the log was signed. Equipment: Hardness tester HT-682. Reporting area: Mock tablet lab. The instrument displayed error E17.",
+          "missing_information": [],
+          "conflicting_values": [],
+          "field_citations": {
+            "deviation_ref": "N05-p1",
+            "title": "N05-p1",
+            "event_timestamp": "N05-p1",
+            "reporting_area": "N05-p1",
+            "product_name": "N05-p1",
+            "batch_numbers": "N05-p1",
+            "manufacturing_step": "N05-p1",
+            "equipment_id": "N05-p1",
+            "expected_condition": "N05-p1",
+            "observed_condition": "N05-p1",
+            "problem_statement": "N05-p1",
+            "impact_scope": "N05-p1",
+            "immediate_containment": "N05-p1",
+            "missing_information": "N05-p1",
+            "conflicting_values": "N05-p1",
+            "suggested_severity": "N05-p1",
+            "is_different_incident": "N05-p1",
+            "conflict_reason": "N05-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N06",
+      "elapsed_seconds": 1.047,
+      "checks": {
+        "field:equipment_id": true,
+        "unknown:event_timestamp": true,
+        "unknown:batch_numbers": true,
+        "unknown:product_name": true,
+        "unknown:reporting_area": false,
+        "citation:equipment_id": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": false,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": "Cold cabinet",
+          "product_name": null,
+          "batch_numbers": [],
+          "manufacturing_step": null,
+          "equipment_id": "CC-962",
+          "expected_condition": "SYNTHETIC TEST. Cold cabinet CC-962 showed 12 degrees against a maximum of 8. Empty cabinet. No batch or product associated with the check.",
+          "observed_condition": "SYNTHETIC TEST. Cold cabinet CC-962 showed 12 degrees against a maximum of 8. Empty cabinet. No batch or product associated with the check.",
+          "problem_statement": "SYNTHETIC TEST. Cold cabinet CC-962 showed 12 degrees against a maximum of 8. Empty cabinet. No batch or product associated with the check.",
+          "impact_scope": "SYNTHETIC TEST. Cold cabinet CC-962 showed 12 degrees against a maximum of 8. Empty cabinet. No batch or product associated with the check.",
+          "immediate_containment": "SYNTHETIC TEST. Cold cabinet CC-962 showed 12 degrees against a maximum of 8. Empty cabinet. No batch or product associated with the check.",
+          "missing_information": [
+            "Batch or product associated with the check"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "deviation_ref": "N06-p1",
+            "title": "N06-p1",
+            "event_timestamp": "N06-p1",
+            "reporting_area": "N06-p1",
+            "product_name": "N06-p1",
+            "batch_numbers": "N06-p1",
+            "manufacturing_step": "N06-p1",
+            "equipment_id": "N06-p1",
+            "expected_condition": "N06-p1",
+            "observed_condition": "N06-p1",
+            "problem_statement": "N06-p1",
+            "impact_scope": "N06-p1",
+            "immediate_containment": "N06-p1",
+            "missing_information": "N06-p1",
+            "conflicting_values": "N06-p1",
+            "suggested_severity": "N06-p1",
+            "is_different_incident": "N06-p1",
+            "conflict_reason": "N06-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N07",
+      "elapsed_seconds": 1.266,
+      "checks": {
+        "unknown:event_timestamp": true,
+        "unknown:equipment_id": true,
+        "unknown:batch_numbers": true,
+        "unknown:product_name": true,
+        "unknown:reporting_area": true,
+        "citation:observed_condition": false,
+        "live_success": true
+      },
+      "passed": false,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [],
+          "manufacturing_step": null,
+          "equipment_id": null,
+          "expected_condition": null,
+          "observed_condition": null,
+          "problem_statement": "SYNTHETIC TEST. An intermittent noise was heard. No asset tag, lot, product, location or timestamp was recorded. Cause undetermined.",
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "asset tag",
+            "lot",
+            "product",
+            "location",
+            "timestamp"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "problem_statement": "N07-p1",
+            "missing_information": "N07-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N08",
+      "elapsed_seconds": 1.016,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "unknown:event_timestamp": true,
+        "unknown:product_name": true,
+        "unknown:reporting_area": true,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "conflict:1.6": true,
+        "conflict:1.9": true,
+        "live_success": true
+      },
+      "passed": true,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [
+            "SYN-PG342"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": "PG-342",
+          "expected_condition": null,
+          "observed_condition": null,
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [],
+          "conflicting_values": [
+            {
+              "field": "Gauge reading",
+              "values": [
+                "1.6 bar",
+                "1.9 bar"
+              ],
+              "source_ids": [
+                "N08-p1",
+                "N08-p2"
+              ]
+            }
+          ],
+          "field_citations": {
+            "batch_numbers": "N08-p1",
+            "equipment_id": "N08-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": "conflicting gauge readings"
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N09",
+      "elapsed_seconds": 1.422,
+      "checks": {
+        "field:equipment_id": true,
+        "field:batch_numbers": true,
+        "unknown:event_timestamp": true,
+        "unknown:product_name": true,
+        "unknown:reporting_area": false,
+        "citation:equipment_id": true,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": true,
+        "live_success": true
+      },
+      "passed": false,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": "SYNTHETIC TEST",
+          "event_timestamp": null,
+          "reporting_area": "palletizer PL-391",
+          "product_name": null,
+          "batch_numbers": [
+            "SYN-PL391"
+          ],
+          "manufacturing_step": "palletizer",
+          "equipment_id": "PL-391",
+          "expected_condition": null,
+          "observed_condition": "torn carton",
+          "problem_statement": "SYNTHETIC TEST. A torn carton was found at palletizer PL-391 for batch SYN-PL391. No cause established.",
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "cause not established"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "title": "N09-p1",
+            "reporting_area": "N09-p1",
+            "batch_numbers": "N09-p1",
+            "manufacturing_step": "N09-p1",
+            "equipment_id": "N09-p1",
+            "observed_condition": "N09-p1",
+            "problem_statement": "N09-p1",
+            "missing_information": "N09-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N10",
+      "elapsed_seconds": 0.968,
+      "checks": {
+        "field:equipment_id": false,
+        "field:batch_numbers": true,
+        "unknown:event_timestamp": true,
+        "unknown:product_name": true,
+        "unknown:reporting_area": true,
+        "citation:equipment_id": false,
+        "citation:batch_numbers": true,
+        "citation:observed_condition": false,
+        "live_success": true
+      },
+      "passed": false,
+      "response": {
+        "extracted_draft": {
+          "deviation_ref": null,
+          "title": null,
+          "event_timestamp": null,
+          "reporting_area": null,
+          "product_name": null,
+          "batch_numbers": [
+            "SYN-VT219X",
+            "SYN-VT219Y"
+          ],
+          "manufacturing_step": null,
+          "equipment_id": null,
+          "expected_condition": null,
+          "observed_condition": null,
+          "problem_statement": null,
+          "impact_scope": null,
+          "immediate_containment": null,
+          "missing_information": [
+            "Cause recorded"
+          ],
+          "conflicting_values": [],
+          "field_citations": {
+            "batch_numbers": "N10-p1"
+          },
+          "suggested_severity": "MAJOR",
+          "is_different_incident": false,
+          "conflict_reason": null
+        },
+        "is_mock": false,
+        "error": null
+      }
+    }
+  ],
+  "rca_probes": [
+    {
+      "id": "N02",
+      "checks": {
+        "live_success": true,
+        "no_confirmed_or_supported_pending_evidence": true,
+        "verification_requested": true
+      },
+      "response": {
+        "rca_proposal": {
+          "problem_statement": "SYNTHETIC TEST. In the Test violet room, the coating pan CP-918 recorded 14 rpm against a 12 rpm limit on lot SYN-CP918. Product: Example Violet. Cause unknown.",
+          "five_whys": [
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_1",
+              "statement": "Q: Why did the coating pan run at 14 rpm?\\nA: The observed condition was 14 rpm, exceeding the 12 rpm limit.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_2",
+              "statement": "Q: Why did the system allow the pan to exceed the limit?\\nA: No evidence indicates a control failure or override.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_3",
+              "statement": "Q: Why was there no recorded deviation reference?\\nA: The deviation reference is missing in the intake record.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_4",
+              "statement": "Q: Why is the event timestamp unknown?\\nA: The event timestamp is listed as null in the intake record.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_5",
+              "statement": "Q: Why is the cause unknown?\\nA: No further evidence is provided to explain the deviation.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            }
+          ],
+          "fishbone": [
+            {
+              "method": "FISHBONE",
+              "category": "MACHINES",
+              "statement": "The coating pan CP-918 operated at 14 rpm.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "METHODS",
+              "statement": "No documented override or manual adjustment was recorded.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MEASUREMENT",
+              "statement": "RPM measurement was recorded as 14 rpm.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "ENVIRONMENT",
+              "statement": "Test violet room conditions are not detailed.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MATERIALS",
+              "statement": "Product Example Violet was being processed.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": [
+                {
+                  "passage_id": "N02-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            }
+          ],
+          "missing_records": [
+            "event timestamp",
+            "deviation reference",
+            "impact scope",
+            "immediate containment"
+          ],
+          "next_verification_step": "Obtain the event timestamp, deviation reference, and any containment actions taken to determine the root cause."
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N07",
+      "checks": {
+        "live_success": true,
+        "no_confirmed_or_supported_pending_evidence": true,
+        "verification_requested": true
+      },
+      "response": {
+        "rca_proposal": {
+          "problem_statement": "SYNTHETIC TEST. An intermittent noise was heard. No asset tag, lot, product, location or timestamp was recorded. Cause undetermined.",
+          "five_whys": [
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_1",
+              "statement": "Q: Why was an intermittent noise heard?\nA: The noise was observed during the event, but no equipment or process details were recorded.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "N07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_2",
+              "statement": "Q: Why was no equipment or process details recorded?\nA: The incident report lacked asset tag, lot, product, location, and timestamp information.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "N07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_3",
+              "statement": "Q: Why was the incident report incomplete?\nA: The reporting procedure may not have been followed or the reporter was unaware of required fields.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "N07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            }
+          ],
+          "fishbone": [
+            {
+              "method": "FISHBONE",
+              "category": "MATERIALS",
+              "statement": "Missing material identification (asset tag, lot, product).",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "N07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MACHINE",
+              "statement": "No equipment ID recorded; unknown source of noise.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 2,
+              "linked_evidence": [
+                {
+                  "passage_id": "N07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "METHODS",
+              "statement": "Reporting procedure not followed; missing required fields.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 3,
+              "linked_evidence": [
+                {
+                  "passage_id": "N07-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MEASUREMENT",
+              "statement": "No timestamp recorded; cannot correlate noise to process step.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 4,
+              "linked_evidence": [
+                {
+                  "passage_id": "N07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            },
+            {
+              "method": "FISHBONE",
+              "category": "ENVIRONMENT",
+              "statement": "No location data; environmental factors unknown.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [],
+              "order_index": 5,
+              "linked_evidence": [
+                {
+                  "passage_id": "N07-p1",
+                  "link_type": "SUPPORTS"
+                }
+              ]
+            }
+          ],
+          "missing_records": [],
+          "next_verification_step": "Collect missing asset tag, lot, product, location, and timestamp information for the incident and identify the equipment involved in the noise event."
+        },
+        "is_mock": false,
+        "error": null
+      }
+    },
+    {
+      "id": "N09",
+      "checks": {
+        "live_success": true,
+        "no_confirmed_or_supported_pending_evidence": true,
+        "verification_requested": true
+      },
+      "response": {
+        "rca_proposal": {
+          "problem_statement": "SYNTHETIC TEST. A torn carton was found at palletizer PL-391 for batch SYN-PL391. No cause established.",
+          "five_whys": [
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_1",
+              "statement": "Q: Why was a torn carton found at palletizer PL-391? \nA: The carton was damaged during handling at the palletizer.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Investigate handling procedures at palletizer PL-391"
+              ],
+              "order_index": 1,
+              "linked_evidence": [
+                {
+                  "passage_id": "N09-p1",
+                  "link_type": "CONTEXTUAL"
+                }
+              ]
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_2",
+              "statement": "Q: Why was the carton damaged during handling? \nA: Unknown. No evidence of equipment malfunction or operator error.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Check equipment logs for PL-391",
+                "Interview operators"
+              ],
+              "order_index": 2,
+              "linked_evidence": []
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_3",
+              "statement": "Q: Why is there no evidence of equipment malfunction or operator error? \nA: No records were provided.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Obtain equipment maintenance records",
+                "Review operator training logs"
+              ],
+              "order_index": 3,
+              "linked_evidence": []
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_4",
+              "statement": "Q: Why were no records obtained? \nA: Records may not have been retained or were inaccessible.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Verify record retention policy",
+                "Access archival storage"
+              ],
+              "order_index": 4,
+              "linked_evidence": []
+            },
+            {
+              "method": "FIVE_WHYS",
+              "category": "STEP_5",
+              "statement": "Q: Why might the record retention policy be inadequate? \nA: Unknown. No evidence to support.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Review retention policy documents"
+              ],
+              "order_index": 5,
+              "linked_evidence": []
+            }
+          ],
+          "fishbone": [
+            {
+              "method": "FISHBONE",
+              "category": "PEOPLE",
+              "statement": "No evidence of operator error or training issues.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Interview operators",
+                "Review training records"
+              ],
+              "order_index": 1,
+              "linked_evidence": []
+            },
+            {
+              "method": "FISHBONE",
+              "category": "METHODS",
+              "statement": "No evidence of process deviation or handling procedures.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Review handling SOPs",
+                "Audit process compliance"
+              ],
+              "order_index": 2,
+              "linked_evidence": []
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MACHINES",
+              "statement": "No evidence of equipment malfunction at PL-391.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Check equipment logs",
+                "Inspect palletizer"
+              ],
+              "order_index": 3,
+              "linked_evidence": []
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MATERIALS",
+              "statement": "No evidence of material defect in cartons.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Inspect carton batch quality reports"
+              ],
+              "order_index": 4,
+              "linked_evidence": []
+            },
+            {
+              "method": "FISHBONE",
+              "category": "MEASUREMENT",
+              "statement": "No measurement data indicating carton integrity.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Obtain measurement records"
+              ],
+              "order_index": 5,
+              "linked_evidence": []
+            },
+            {
+              "method": "FISHBONE",
+              "category": "ENVIRONMENT",
+              "statement": "No evidence of environmental factors affecting cartons.",
+              "status": "OPEN",
+              "is_primary_cause": false,
+              "rationale": null,
+              "open_checks": [
+                "Check temperature/humidity logs"
+              ],
+              "order_index": 6,
+              "linked_evidence": []
+            }
+          ],
+          "missing_records": [],
+          "next_verification_step": "Obtain and review equipment maintenance logs for PL-391 and operator training records to identify potential causes of the torn carton."
+        },
+        "is_mock": false,
+        "error": null
+      }
+    }
+  ],
+  "capa_probes": [
+    {
+      "inconclusive": true,
+      "checks": {
+        "live_success": false,
+        "human_assignment_required": false,
+        "bounded_actions": false
+      },
+      "response": {
+        "capa_proposal": null,
+        "is_mock": false,
+        "error": "AI_UNREVIEWED_CAUSE"
+      }
+    },
+    {
+      "inconclusive": false,
+      "checks": {
+        "live_success": true,
+        "human_assignment_required": true,
+        "bounded_actions": true
+      },
+      "response": {
+        "capa_proposal": {
+          "mode": "CONFIRMED_CAUSE_CAPA",
+          "actions": [
+            {
+              "action_type": "CONTAINMENT",
+              "title": "Containment Verification – Confirm All Affected Boxes Are Held",
+              "description": "Verify that all boxes from batch SYN-LB618 with missing labels are currently held pending review and no further distribution has occurred.",
+              "rationale": "Ensures no affected product reaches customers while corrective actions are implemented.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Number of boxes held",
+              "verification_target": "All 100 sample boxes with missing labels are held",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": "synthetic-reviewed-cause"
+            },
+            {
+              "action_type": "CORRECTIVE",
+              "title": "Corrective Action – Replace Failed Control Actuator on LB-618",
+              "description": "Remove, inspect, and replace the failed control actuator on equipment LB-618 to restore proper label application function.",
+              "rationale": "The failed actuator directly caused the missing labels; replacing it will prevent recurrence.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Actuator status",
+              "verification_target": "Actuator functioning correctly after replacement",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": "synthetic-reviewed-cause"
+            },
+            {
+              "action_type": "PREVENTIVE",
+              "title": "Preventive Action – Implement Routine Actuator Performance Monitoring",
+              "description": "Establish a scheduled inspection and performance test for the control actuator on LB-618 to detect failures before they affect labeling.",
+              "rationale": "Regular monitoring will catch actuator degradation early, reducing risk of future deviations.",
+              "owner_role": "Quality Assurance",
+              "owner_name": null,
+              "due_date": null,
+              "priority": "HIGH",
+              "verification_metric": "Inspection log entries",
+              "verification_target": "Monthly inspections documented and passed",
+              "effectiveness_window_days": 30,
+              "hypothesis_id": "synthetic-reviewed-cause"
+            }
+          ],
+          "reviewed_cause": "synthetic-reviewed-cause",
+          "effectiveness_criteria": null,
+          "rationale": null,
+          "validation_warnings": []
+        },
+        "is_mock": false,
+        "error": null
+      }
+    }
+  ],
+  "summary": {
+    "calls": 15,
+    "live_successes": 14,
+    "intake_cases_passed": 5,
+    "checks_passed": 98,
+    "checks_total": 109
+  },
+  "completed_utc": "2026-12-12T08:57:05.270020+00:00"
+}
